@@ -336,7 +336,7 @@ function renderLobby(){
         li.innerHTML=`<div class="player-avatar" style="background:${avColors[i%avColors.length]}">${p.name[0].toUpperCase()}</div><span class="player-name">${esc(p.name)}</span>${(p.pid==='host'||(i===0&&!isHost))?'<span class="badge">Host</span>':''}`;
         ul.appendChild(li);
     });
-    document.getElementById('pCount').textContent=ps.length+' / 20';
+    document.getElementById('pCount').textContent=ps.length+' / 50';
     if(isHost){const b=document.getElementById('startBtn');b.disabled=ps.length<2;document.getElementById('startHint').textContent=ps.length<2?'Need at least 2 players':'Ready to start!'}
 }
 function copyLink(){
